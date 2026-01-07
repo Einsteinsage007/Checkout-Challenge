@@ -15,7 +15,8 @@ body {
 .parent {
   background-color: var(--White);
   width: 800px;
-  margin: auto;
+  margin: 40%;
+  margin-top: 150px;
   display: flex;
   height: 600px;
   border-radius: 10px;
