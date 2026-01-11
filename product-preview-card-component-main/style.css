@@ -9,14 +9,14 @@
   --White: hsl(0, 0%, 100%);
 }
 body {
-  width: 1440px;
+  width: 100%;
   background-color: var(--Cream);
 }
 .parent {
   background-color: var(--White);
   width: 800px;
-  margin: 40%;
-  margin-top: 150px;
+  margin: auto;
+  margin-top: 50px;
   display: flex;
   height: 600px;
   border-radius: 10px;
